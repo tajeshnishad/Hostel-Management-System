@@ -1,3 +1,4 @@
+"""CLI entry point for the Hostel Management System."""
 from manager import HostelManager
 
 
